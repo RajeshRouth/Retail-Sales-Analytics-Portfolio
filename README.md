@@ -49,17 +49,35 @@ The project demonstrates an end-to-end data analytics workflow using Excel, SQL,
 - January recorded the highest monthly sales.
 - November recorded the lowest monthly sales.
 - Online was the largest sales channel by order count.
+  
+## 📂 Project Structure
 
-## 📂 Project Files
+```text
+Retail-Sales-Analytics-Portfolio/
+│
+├── 01_Excel/
+│   ├── Retail_Sales_Analytics_Dashboard (Excel).xlsx
+│   └── Retail_Sales_Analytics_Project.xlsx
+│
+├── 02_SQL/
+│   └── Retail_Sales_Analytics_SQL_Project. SQL.sql
+│
+├── 03_Python/
+│   ├── retail_sales_analysis.py
+│   ├── Retail_Sales_Analysis_Report.xlsx
+│   ├── Retail_Sales_Analytics_Project.xlsx
+│   └── Retail_Sales_Cleaned_Data.csv
+│
+├── 04_PowerBI/
+│   └── power bi dashbord.pbix
+│
+├── 05_Presentation/
+│   ├── Rajesh_Routh_Retail_Sales_Analytics_Project.pptx
+│   └── Rajesh_Routh_Retail_Sales_Analytics_Project.pdf
+│
+└── README.md
+```
 
-- Excel Dashboard: `Retail_Sales_Analytics_Dashboard (Excel).xlsx`
-- SQL Project: `Retail_Sales_Analytics_SQL_Project. SQL.sql`
-- Python Script: `retail_sales_analysis.py`
-- Python Report: `Retail_Sales_Analysis_Report.xlsx`
-- Cleaned Dataset: `Retail_Sales_Cleaned_Data.csv`
-- Power BI Dashboard: `power bi dashbord.pbix`
-- Project Presentation: `Rajesh_Routh_Retail_Sales_Analytics_Project.pptx`
-- PDF Presentation: `Rajesh_Routh_Retail_Sales_Analytics_Project.pdf`
 
 ## 👨‍💻 About Me
 
